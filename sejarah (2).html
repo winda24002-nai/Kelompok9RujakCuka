@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sejarah Rujak Cuka</title>
+<style>
+/* Layout: satu halaman bersih, tiga jalur (Sejarah, Resep, Filosofi Maskot Rukka) lewat hash. Hanya merah bata dan putih, semua huruf Times New Roman. */
+:root{
+  --bg:#86170c; --surface:#6f1209; --fg:#ffffff; --muted:#f0d4cc;
+  --line:rgba(255,255,255,.35); --on-light:#86170c;
+  --font:"Times New Roman",Times,"Liberation Serif",serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:#86170c}
+body{margin:0}
+img{max-width:100%}
+body{
+  background:var(--bg); color:var(--fg); font-family:var(--font);
+  font-size:19px; line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 40px;
+}
+.wrap{max-width:720px;margin:0 auto;hyphens:auto;-webkit-hyphens:auto}
+h1,h2,h3{font-family:var(--font);font-weight:700;text-wrap:balance;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* kepala halaman */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:36px 0 24px}
+.titlebox{min-width:0}
+.region{display:block;font-size:.85rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.top h1{font-size:clamp(3rem,13vw,4.6rem);line-height:1}
+.rukka{
+  width:clamp(120px,32vw,190px);height:auto;flex:none;
+  filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff);
+}
+
+/* beranda */
+.paths{display:grid;gap:14px;padding:0;margin:8px 0 0;list-style:none}
+.path{
+  display:flex;align-items:center;gap:16px;text-decoration:none;
+  background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:22px 20px;min-width:0;
+}
+.path:hover{border-color:#fff}
+.path h2{font-size:1.6rem;line-height:1.15;flex:1;min-width:0}
+.path .go{font-size:1.6rem}
+.foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);text-align:center;font-size:.9rem;color:var(--muted)}
+
+/* halaman dalam */
+.view{display:none}
+.view.on{display:block}
+.back{display:inline-block;margin:4px 0 8px;font-weight:700;text-decoration:none}
+.back:hover{text-decoration:underline}
+.view h2.title{font-size:clamp(2rem,8vw,2.7rem);line-height:1.1;margin:4px 0 16px}
+.view h3{font-size:1.4rem;margin:26px 0 8px}
+.panel{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:6px 22px 22px}
+.panel p{margin:14px 0;text-align:justify;text-indent:2em}
+.rule{height:1px;background:var(--line);margin:20px 0 6px;border:0}
+
+ol.list,ol.steps{margin:0;padding-left:1.5em;text-align:justify}
+ol.list li,ol.steps li{margin:5px 0;padding-left:.2em}
+ol.list li::marker,ol.steps li::marker{font-weight:700}
+
+ol.items li{margin:12px 0}
+.figure{display:block;width:100%;height:auto;border-radius:14px;margin:4px 0 18px}
+.figure.photo{max-width:520px;margin-inline:auto}
+.figure.after{margin:18px 0 0}
+
+/* daftar sumber */
+.refs{list-style:none;margin:0;padding:0;font-size:.95rem}
+.refs li{padding-left:2em;text-indent:-2em;margin:9px 0;text-align:justify;overflow-wrap:anywhere;hyphens:manual}
+
+@media (prefers-reduced-motion:no-preference){
+  .path{transition:border-color .15s, transform .15s}
+  .path:hover{transform:translateY(-2px)}
+}
+</style>
+</head>
+<body>
+<div class="wrap" lang="id">
+
+  <header class="top">
+    <div class="titlebox">
+      <span class="region">Jawa Barat</span>
+      <h1>Rujak<br>Cuka</h1>
+    </div>
+    <img class="rukka" src="rukka.png" alt="Rukka, maskot rujak cuka berupa mangga dengan ikat kepala Sunda, memegang sendok dan semangkuk rujak">
+  </header>
+
+  <section class="view on">
+    <a class="back" href="index.html">← Kembali</a>
+    <h2 class="title">Sejarah</h2>
+    <div class="panel">
+      <h3>Sejarah dan Dinamika Rujak di Nusantara</h3>
+      <p>Rujak termasuk salah satu jajanan tradisional Jawa yang paling tua, sebab jejak keberadaannya dapat ditelusuri kembali hingga masa Mataram Kuno. Bukti tertulis yang paling jelas mengenai hal tersebut tercantum dalam Prasasti Paradah, yang dikeluarkan pada paruh pertama abad X ketika Sri Maharaja Rakai Hino Dyah Sindok Sri Isanawikrama Dharmottungadewawijaya memerintah. Prasasti itu menyebutkan istilah rujak, yang dimaksudkan sebagai salah satu persembahan dalam upacara <i>sima</i> (Damais, 1955; Jones, 1984; Nastiti, 2016). Selain tercatat pada prasasti tersebut, kata yang berkaitan dengan rujak juga ditemukan dalam karya Juynboll (1912), merujuk <i>Wirātaparwa</i> 77 yang memuat kata <i>manrujak</i> pada bagian <i>śilimukha</i>, sehingga naskah ini memperkuat bukti kebahasaan mengenai keberadaan rujak pada masa lampau.</p>
+      <p>Setelah bukti dari naskah sastra tersebut, penyebutan rujak dalam prasasti dapat dicermati lebih rinci melalui Prasasti Paradah II. Prasasti ini memuat kalimat “<i>umańső ta jnu skar rujak anaběh ta san makuwun [baca: matuwun] mandiri ta sira kabaih pinhai pramula ta manambah hu</i>” (Brandes, 1913: 102; Damais, 1955: 60; Nastiti, 2016). Nastiti (2016) menerjemahkan kalimat tersebut menjadi “mempersembahkan bedak, bunga, rujak, pemukulan sang <i>matuwung</i>, mereka semua berdiri, <i>pinhai</i>, <i>pramula</i> memuja ke arah.” Penafsiran terhadap isi Prasasti Paradah I dan II tersebut kemudian dilengkapi oleh Zoetmulder dan Robson (1995), yang menyatakan bahwa kata yang digunakan berasal dari <i>rurujak</i>, yang berarti rujak atau <i>salad</i>.</p>
+      <p>Agar kutipan tersebut dapat dipahami secara utuh, konteks upacara tempat rujak dipersembahkan perlu diuraikan terlebih dahulu. Penetapan <i>sima</i> merupakan anugerah raja yang diperuntukkan bagi pendirian dan pemeliharaan bangunan suci yang berdiri di atas lahan <i>sima</i>. Pembentukan <i>sima</i> itu melibatkan sebuah upacara yang terkadang dilanjutkan dengan pesta, dan pesta tersebut dihadiri oleh para pejabat, warga desa, serta pemandu upacara <i>sima</i> seperti <i>makudur</i> (Jones, 1984; Nastiti, 2016). Dengan demikian, rujak dihidangkan dalam rangkaian upacara keagamaan sekaligus perjamuan bersama yang melibatkan berbagai kalangan masyarakat.</p>
+      <p>Dalam perjamuan tersebut, rujak tidak disajikan seorang diri, melainkan bersama beragam hidangan lainnya. Prasasti Paradah I dan II mencantumkan berbagai hidangan hari raya sebelum menyebutkan rujak, yaitu <i>dwadwal</i> (dodol), tuak, <i>asam</i> (asam), <i>kadiwas</i> (ikan), <i>hurang</i> (udang), <i>getam</i> (kepiting), <i>bilulung</i> (ikan), <i>ciñca</i> (minuman), <i>kuluban</i>, <i>tetis</i>, <i>hatiga</i> (telur), <i>ambil-ambil</i> (kue), dan sebagainya (Brandes, 1913). Daftar tersebut memperlihatkan bahwa rujak hadir di tengah aneka makanan dan minuman yang disiapkan untuk perayaan pada masa itu.</p>
+
+      <h3>Rujak dalam Budaya Sunda</h3>
+      <p>Setelah menelusuri jejak rujak pada masa Mataram Kuno, uraian berikutnya beralih ke rujak dalam budaya Sunda, yang tumbuh dalam budaya makan yang sangat dekat dengan hasil tumbuhan. Menurut Suriawiria (2001, dalam Rahman, 2018), sekitar 65 persen dari kurang lebih 80 jenis makanan yang dikonsumsi orang Sunda berasal dari tumbuhan. Rahman (2018) menambahkan bahwa sayuran mentah atau rebus yang disertai sambal terasi hampir selalu hadir di rumah tangga dan rumah makan Sunda. Kebiasaan menikmati bahan nabati dengan bumbu pedas itu menjadi latar yang masuk akal bagi berkembangnya rujak di wilayah Sunda.</p>
+      <p>Keterangan tertulis tentang cita rasa dalam budaya makan Sunda dapat ditemukan dalam naskah <i>Sanghyang Siksa Kandang Karesian</i> yang ditulis pada tahun 1518 Masehi. Naskah tersebut membagi rasa makanan ke dalam enam jenis, yaitu asin, pedas, pahit, masam, gurih, dan manis (Rahman, 2018). Rasa asin, pedas, masam, dan manis itu juga menjadi ciri bumbu rujak yang tersusun dari garam, cabai, asam, dan gula, sebagaimana bahan-bahan tersebut telah disebutkan dalam sumber epigrafi Jawa. Meskipun demikian, kutipan naskah yang dibahas Rahman (2018) tidak menyebut rujak secara langsung, sehingga kesamaan ini hanya menunjukkan kedekatan unsur rasa.</p>
+      <p>Pengamat gastronomi Sunda Riadi Darwis, sebagaimana dilaporkan Izzah (2025), menyatakan bahwa keistimewaan rujak dan <i>lalaban</i> Sunda terletak pada banyaknya jenis serta ragam rasanya. Keragaman itu tampak di Kota Bandung, tempat rujak disajikan dalam bentuk rujak <i>bebeg</i> yang ditumbuk, rujak cuka berkuah pedas asam manis, rujak <i>coel</i> dengan bumbu terpisah, rujak asinan dengan kacang yang melimpah, hingga rujak banci yang memadukan rujak ulek dengan rujak cuka.</p>
+      <p>Dengan demikian, rujak dalam budaya Sunda berkembang sebagai bagian dari budaya makan yang akrab dengan buah, sayuran, dan bumbu pedas, dan wujudnya terus beragam hingga sekarang. Meskipun belum ada sumber yang menghubungkan secara langsung rujak dalam Prasasti Paradah dengan ragam rujak Sunda tersebut, kesamaan bahan dasar berupa buah dan bumbu pedas, manis, asin, serta masam memperlihatkan kedekatan karakter rujak di kedua wilayah.</p>
+
+      <h3>Sejarah Cuka</h3>
+      <p>Penggunaan cuka dalam rujak di daerah Priangan tercatat telah ada sebelum tahun 1919-1932, dilihat dari arsip Wijnand Kerkhoff (Nationaal Archief, 1937). Cuka yang digunakan pada rujak cuka saat itu atau sebelumnya kemungkinan masih menggunakan cuka tradisional hasil fermentasi bahan tertentu. Jenis cuka tradisional yang dipakai dalam rujak cuka biasanya berupa cuka hasil fermentasi air nira atau biasa disebut cuka aren/jawa. Cuka ini mempunyai konsentrasi asam lebih rendah berbau khas dan banyak digunakan dalam masakan tradisional seperti Asinan Bogor dan Pempek (Indrawanto, 2026).</p>
+      <p>Asam asetat sintetis atau cuka sintetis pertama kali berhasil dibuat secara laboratorium dari zat anorganik oleh kimiawan Hermann Kolbe dari Jerman pada tahun 1845. Pada abad ke-20, proses pembuatan asam asetat sintetis semakin berkembang dan diproduksi secara massal untuk skala industri, terutama oleh perusahaan kimia asal Amerika Serikat, Mosanto. Metode Mosanto kemudian menjadi standar utama produksi asam asetat sintetis dunia sejak 1960-an (Britannica, 2026). Cuka sintetis jenis ini melalui proses yang lebih cepat serta dapat menghasilkan cuka sintetis berbiaya rendah secara massal. Cuka sintetis berwarna putih dan banyak digunakan dalam tambahan masakan karena tidak mengubah warna asli makanan.</p>
+      <p>Setelah perkembangan cuka sintetis di dunia dan kebutuhan cuka masak berbiaya rendah di Indonesia, berdiri PT SIDOLA pada 1973 di Bandung yang memproduksi Cuka Makan DIXI yang terkenal hingga sekarang. Penggunaan cuka pada rujak cuka perlahan mulai berganti menggunakan cuka sintetis atau biasa disebut juga cuka makan karena harganya yang cenderung murah dan mudah didapatkan. Salah satu contoh penggunaan cuka makan adalah untuk mengawetkan bahan makanan dalam produk acar sehingga dapat bertahan lebih lama. Selain sebagai pengawet, penambahan cuka juga dapat melezatkan masakan misalnya bakso, rujak cuka, dan pempek (Sidola, 2025)</p>
+
+      <h3>Sejarah Setiap Bahan Rujak Cuka</h3>
+      <ol class="list items">
+        <li><strong>Bengkoang:</strong> Bengkuang (<i>Pachyrhizus erosus</i>) merupakan tanaman umbi berwarna putih yang berasal dari daerah Amerika Tengah dan Selatan, khususnya Meksiko. Penggunaan bengkuang bermula dari masyarakat Aztec yang memanfaatkan biji dan umbinya sebagai obat-obatan dan bagian luar tumbuhannya sebagai racun. Setelah era kejayaan Aztec, bangsa Spanyol datang dan di era kolonialisasi tersebut tanaman ini dibawa melalui jalur perdagangan <i>Manila Galleon</i> pada abad ke-16 menuju Filipina. Dari perdagangan wilayah Asia Tenggara ini tanaman bengkuang masuk ke Indonesia dari Manila melalui Ambon. Bengkuang kini banyak dibudidayakan di daerah dataran rendah terutama di daerah Jawa, Madura dan Sumatera. (Socfindo Conservation, 2026; Mahanani, 2022).</li>
+        <li><strong>Pepaya dan Nanas:</strong> Berasal dari Benua Amerika (Dunia Baru). Dibawa dan diperkenalkan di kawasan Nusantara pada penghujung abad ke-16 (Reid, 2014).</li>
+        <li><strong>Mentimun:</strong> Telah banyak terdapat dan tumbuh melimpah di seluruh Nusantara/Asia Tenggara menjelang tahun 1500. Dicatat oleh armada ekspedisi Laksamana Cheng Ho dari Tiongkok pada awal abad ke-15 sebagai salah satu jenis sayuran yang paling umum ditemui di pelabuhan-pelabuhan Asia Tenggara (Reid, 2014).</li>
+        <li><strong>Tauge (Kecambah Kacang Hijau):</strong> Olahan tauge berkembang dari pembudidayaan kacang mung (<i>Phaseolus aureus</i>) yang dibawa dan dipopulerkan oleh pedagang Tionghoa (Cina) di pelabuhan-pelabuhan Nusantara menjelang abad ke-15 (Reid, 2014).</li>
+        <li><strong>Cabe / Cabai (<i>Capsicum</i>):</strong> Berasal dari Amerika Selatan (Dunia Baru) yang dibawa oleh pelaut Portugis dan Spanyol pada penghujung abad ke-16. Cabai menyebar sangat cepat di Indonesia hingga pada tahun 1596 orang Belanda mencatat cabai telah banyak ditanam di Jawa dan digunakan oleh Gubernur Banten sebagai pengganti lada (Reid, 2014).</li>
+        <li><strong>Gula Merah (Gula Aren / Gula Kelapa):</strong> Merupakan pemanis asli khas Nusantara dan Asia Tenggara. Diproduksi secara tradisional sejak zaman kuno dengan rebusan nira pohon aren (<i>arenga</i>) sebagai bahan pemanis yang menjadi komoditas niaga antarpulau utama (dipasok dari Jepara, Jakarta, dan wilayah lainnya) (Reid, 2014).</li>
+        <li><strong>Kol/kubis:</strong> Tanaman kubis (<i>Brassica oleracea</i>) berasal dari kawasan Mediterania dan pantai Atlantik Eropa, di mana tanaman ini telah dibudidayakan selama ribuan tahun sejak zaman Yunani dan Romawi Kuno. Berdasarkan serat <i>Centhini</i> yang terbit tahun 1816, kubis dibawa ke Indonesia oleh bangsa Belanda untuk ditanam dan dibudidayakan (Kebunindo, t.t.).</li>
+      </ol>
+
+      <hr class="rule">
+      <h3>Daftar Sumber</h3>
+      <ul class="refs">
+        <li>Brandes, J. L. A. (1913). Oud-Javaansche oorkonden. Albrecht &amp; Co.</li>
+        <li>Brulotte, R. L., &amp; Di Giovine, M. A. (Eds.). (2014). Edible identities: Food as cultural heritage. Ashgate Publishing.</li>
+        <li>Damais, L.-C. (1955). Etudes d'epigraphie Indonesienne. Bulletin de l'Ecole Francaise d'Extreme Orient, 47(1), 7–290. <a href="https://doi.org/10.3406/befeo.1955.5396" target="_blank" rel="noopener">https://doi.org/10.3406/befeo.1955.5396</a></li>
+        <li>Encyclopædia Britannica. (2026). Acetic acid. Dalam Encyclopædia Britannica. <a href="https://www.britannica.com/science/acetic-acid" target="_blank" rel="noopener">https://www.britannica.com/science/acetic-acid</a></li>
+        <li>Indrawanto, E. (2026). Mengenal cuka aren atau cuka Jawa. Evi Indrawanto. <a href="https://www.eviindrawanto.com/mengenal-cuka-aren-atau-cuka-jawa/" target="_blank" rel="noopener">https://www.eviindrawanto.com/mengenal-cuka-aren-atau-cuka-jawa/</a></li>
+        <li>Jones, A. M. B. (1984). Early tenth-century Java from the inscriptions. Foris Publications.</li>
+        <li>Juynboll, H. H. (1912). Wirātaparwa: Oud Javaansch proza-geschrift. Martinus Nijhoff.</li>
+        <li>Kebunindo. (t.t.). Kubis: Asal usul, kandungan dan varietas kubis. <a href="https://www.kebunindo.com/pertanian/kubis" target="_blank" rel="noopener">https://www.kebunindo.com/pertanian/kubis</a></li>
+        <li>Kerkhoff, W. (1937). Het paradijs van Java. Uitgevers-Maatschappij Het Vaderland.</li>
+        <li>Mahanani, R. (2022). Punya banyak nama di Indonesia, sebenarnya dari mana bengkuang berasal? <a href="http://adjar.grid.id" target="_blank" rel="noopener">http://adjar.grid.id</a></li>
+        <li>Majalah Api Kartini. (1963). Resep sambal cuka. Api Kartini, (11–12).</li>
+        <li>Nastiti, T. S. (2016). Perempuan Jawa: Kedudukan dan peranannya dalam masyarakat abad VIII-XV. Pustaka Jaya.</li>
+        <li>PT Sidola. (2025). Profil produk consumer goods: Cuka Makan DIXI. PT Sidola. <a href="https://www.sidola.com/consumergoods/?profil" target="_blank" rel="noopener">https://www.sidola.com/consumergoods/?profil</a></li>
+        <li>Rahman, F. (2018a). Jejak rasa Nusantara: Sejarah kuliner Indonesia. Gramedia Pustaka Utama.</li>
+        <li>Rahman, F. (2018b). Sunda dan budaya lalaban: Melacak masa lalu budaya makan Sunda. Metahumaniora, 8(3), 289–299. <a href="https://doi.org/10.24198/metahumaniora.v8i3.20708" target="_blank" rel="noopener">https://doi.org/10.24198/metahumaniora.v8i3.20708</a></li>
+        <li>Raihan, M. F. (2022, 7 September). Mengenal tingkeban, tradisi Sunda untuk ibu hamil. detikJabar. <a href="https://www.detik.com/jabar/budaya/d-6278187/mengenal-tingkeban-tradisi-sunda-untuk-ibu-hamil" target="_blank" rel="noopener">https://www.detik.com/jabar/budaya/d-6278187/mengenal-tingkeban-tradisi-sunda-untuk-ibu-hamil</a></li>
+        <li>Reid, A. (2014). Asia Tenggara dalam kurun niaga 1450-1680, Jilid 1: Tanah di bawah angin. Yayasan Pustaka Obor Indonesia.</li>
+        <li>Rockower, P. S. (2012). Recipes for gastrodiplomacy. Place Branding and Public Diplomacy, 8(3), 235–246. <a href="https://doi.org/10.1057/pb.2012.17" target="_blank" rel="noopener">https://doi.org/10.1057/pb.2012.17</a></li>
+        <li>Socfindo Conservation. (2026). <a href="https://www.socfindoconservation.co.id" target="_blank" rel="noopener">https://www.socfindoconservation.co.id</a></li>
+        <li>Sultani, Z. I. M. (2023). Rujak dalam Prasasti Paradah I dan II masa Mataram Kuno.</li>
+        <li>Suriawiria, U. (2001). Makanan tradisional Sunda dan nilainya. Alumni.</li>
+        <li>Suryati. (1962). Buku masakan Indonesia modern. Swada.</li>
+        <li>T., N. J. (2014). Folklor dalam tradisi nujuh bulanan di Kecamatan Cilawu Kabupaten Garut untuk bahan pembelajaran membaca artikel budaya di SMA. Lokabasa, 5(2), 162–167. <a href="https://doi.org/10.17509/jlb.v5i2.3150" target="_blank" rel="noopener">https://doi.org/10.17509/jlb.v5i2.3150</a></li>
+        <li>TasteAtlas. (2026). Best fruit salads in the world. TasteAtlas. <a href="https://www.tasteatlas.com/best-rated-fruit-salads-in-the-world" target="_blank" rel="noopener">https://www.tasteatlas.com/best-rated-fruit-salads-in-the-world</a></li>
+        <li>Trubek, A. B. (2000). Haute cuisine: How the French invented the culinary profession. University of California Press.</li>
+        <li>Urry, J. (2009). Mobilities. Dalam B. S. Turner (Ed.), The new Blackwell companion to social theory (hlm. 478–495). Wiley-Blackwell. <a href="https://doi.org/10.1002/9781444304992.ch23" target="_blank" rel="noopener">https://doi.org/10.1002/9781444304992.ch23</a></li>
+        <li>Zoetmulder, P. J., &amp; Robson, S. O. (1995). Kamus Jawa Kuno-Indonesia (Darusprapto &amp; S. Surayitno, Penerj.; Jil. 1). PT Gramedia Pustaka Utama.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="foot">Rujak Cuka · Jawa Barat</p>
+</div>
+</body>
+</html>

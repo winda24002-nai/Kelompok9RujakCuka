@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resep Rujak Cuka</title>
+<style>
+/* Layout: satu halaman bersih, tiga jalur (Sejarah, Resep, Filosofi Maskot Rukka) lewat hash. Hanya merah bata dan putih, semua huruf Times New Roman. */
+:root{
+  --bg:#86170c; --surface:#6f1209; --fg:#ffffff; --muted:#f0d4cc;
+  --line:rgba(255,255,255,.35); --on-light:#86170c;
+  --font:"Times New Roman",Times,"Liberation Serif",serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:#86170c}
+body{margin:0}
+img{max-width:100%}
+body{
+  background:var(--bg); color:var(--fg); font-family:var(--font);
+  font-size:19px; line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 40px;
+}
+.wrap{max-width:720px;margin:0 auto;hyphens:auto;-webkit-hyphens:auto}
+h1,h2,h3{font-family:var(--font);font-weight:700;text-wrap:balance;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* kepala halaman */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:36px 0 24px}
+.titlebox{min-width:0}
+.region{display:block;font-size:.85rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.top h1{font-size:clamp(3rem,13vw,4.6rem);line-height:1}
+.rukka{
+  width:clamp(120px,32vw,190px);height:auto;flex:none;
+  filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff);
+}
+
+/* beranda */
+.paths{display:grid;gap:14px;padding:0;margin:8px 0 0;list-style:none}
+.path{
+  display:flex;align-items:center;gap:16px;text-decoration:none;
+  background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:22px 20px;min-width:0;
+}
+.path:hover{border-color:#fff}
+.path h2{font-size:1.6rem;line-height:1.15;flex:1;min-width:0}
+.path .go{font-size:1.6rem}
+.foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);text-align:center;font-size:.9rem;color:var(--muted)}
+
+/* halaman dalam */
+.view{display:none}
+.view.on{display:block}
+.back{display:inline-block;margin:4px 0 8px;font-weight:700;text-decoration:none}
+.back:hover{text-decoration:underline}
+.view h2.title{font-size:clamp(2rem,8vw,2.7rem);line-height:1.1;margin:4px 0 16px}
+.view h3{font-size:1.4rem;margin:26px 0 8px}
+.panel{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:6px 22px 22px}
+.panel p{margin:14px 0;text-align:justify;text-indent:2em}
+.rule{height:1px;background:var(--line);margin:20px 0 6px;border:0}
+
+ol.list,ol.steps{margin:0;padding-left:1.5em;text-align:justify}
+ol.list li,ol.steps li{margin:5px 0;padding-left:.2em}
+ol.list li::marker,ol.steps li::marker{font-weight:700}
+
+ol.items li{margin:12px 0}
+.figure{display:block;width:100%;height:auto;border-radius:14px;margin:4px 0 18px}
+.figure.photo{max-width:520px;margin-inline:auto}
+.figure.after{margin:18px 0 0}
+
+/* daftar sumber */
+.refs{list-style:none;margin:0;padding:0;font-size:.95rem}
+.refs li{padding-left:2em;text-indent:-2em;margin:9px 0;text-align:justify;overflow-wrap:anywhere;hyphens:manual}
+
+@media (prefers-reduced-motion:no-preference){
+  .path{transition:border-color .15s, transform .15s}
+  .path:hover{transform:translateY(-2px)}
+}
+</style>
+</head>
+<body>
+<div class="wrap" lang="id">
+
+  <header class="top">
+    <div class="titlebox">
+      <span class="region">Jawa Barat</span>
+      <h1>Rujak<br>Cuka</h1>
+    </div>
+    <img class="rukka" src="rukka.png" alt="Rukka, maskot rujak cuka berupa mangga dengan ikat kepala Sunda, memegang sendok dan semangkuk rujak">
+  </header>
+
+  <section class="view on">
+    <a class="back" href="index.html">← Kembali</a>
+    <h2 class="title">Resep Rujak Cuka</h2>
+    <img class="figure photo" src="rujak-cuka.jpg" alt="Semangkuk rujak cuka dalam mangkuk putih berisi mentimun, nanas, kol, toge, dan kacang tanah dalam kuah merah">
+    <div class="panel">
+      <h3>Bahan-bahan:</h3>
+      <ol class="list">
+        <li>Nanas</li>
+        <li>Bengkoang</li>
+        <li>Mentimun</li>
+        <li>Kacang tanah (digoreng untuk taburan)</li>
+        <li>Toge</li>
+        <li>Kol</li>
+        <li>Cuka</li>
+        <li>Cabe</li>
+        <li>Garam</li>
+        <li>Gula merah</li>
+        <li>Pepaya setengah matang</li>
+      </ol>
+
+      <h3>Adapun cara pembuatannya ialah:</h3>
+      <ol class="steps">
+        <li>Ulek cabe, garam, dan gula merah hingga halus.</li>
+        <li>Masukkan bumbu halus ke dalam wadah, lalu beri air serta cuka.</li>
+        <li>Masukkan bahan-bahan buah dan sayur yang sudah disiapkan.</li>
+        <li>Aduk hingga seluruh bahan tercampur rata.</li>
+        <li>Tambahkan kacang tanah goreng di atasnya.</li>
+        <li>Rujak cuka siap disajikan.</li>
+      </ol>
+
+      <hr class="rule">
+      <p>Selain resep rujak cuka terkini yang memadukan kuah dengan aneka buah dan sayur, resep bumbu dasar hidangan ini juga ditemukan dalam catatan sejarah sebagai entitas yang berdiri sendiri. Berdasarkan arsip majalah Api Kartini edisi No. 11-12 tahun 1963 tercatat sebuah resep dengan nama Sambal Tjuka.</p>
+      <p>Komposisi dan metode pembuatan Sambal Tjuka pada masa itu sangat mirip dengan dasar kuah rujak cuka modern. Bahan-bahan yang digunakan meliputi kacang tanah sangrai, lombok (cabai) merah, bawang putih, gula, garam, tjuka (cuka), air matang, dan vetsin. Proses pembuatannya dilakukan dengan menumbuk halus semua bahan tersebut, lalu mencairkannya menggunakan cuka dan air matang. Temuan ini menunjukkan bahwa profil rasa asam, manis, dan pedas dari racikan cuka ini telah terdokumentasi dan digunakan dalam tradisi kuliner nusantara sejak era 1960-an.</p>
+    </div>
+  </section>
+
+  <p class="foot">Rujak Cuka · Jawa Barat</p>
+</div>
+</body>
+</html>
